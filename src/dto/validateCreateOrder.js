@@ -30,4 +30,4 @@ function validateCreateOrder(payload) {
     };
 }
 
-module.exports = { validateCreateOrder };
+module.exports = require('./createOrderValidation');
